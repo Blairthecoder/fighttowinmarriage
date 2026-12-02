@@ -39,6 +39,65 @@ _scripture_list = "".join(
 
 POSTS = [
     {
+        "slug": "god-is-doing-a-new-thing-in-your-marriage",
+        "title": "God Is Doing a New Thing in Your Marriage: How to See It",
+        "seo_title": "God Is Doing a New Thing in Your Marriage | Isaiah 43:19",
+        "desc": "When your marriage looks unchanged or worse, Isaiah 43:19 offers a new perspective. Learn how to recognize growth, surrender control and take wise next steps.",
+        "date": "2026-12-02",
+        "hub": "restoration",
+        "intent": "faith",
+        "excerpt": "A difficult season does not automatically mean God is absent. Learn how to ask for eyes to see, practice what you have prayed for and trust God with the outcome.",
+        "body": """
+<p>When you have prayed, fasted and tried to do the right things, it can be discouraging when your marriage still looks unchanged - or even worse. The December 1 Fight to Win Marriages prayer call invited husbands and wives to consider another possibility: <strong>what if God is already doing a new thing, but it does not look the way you expected?</strong></p>
+<blockquote class="verse">&ldquo;Behold, I will do a new thing, now it shall spring forth; shall you not know it?&rdquo;<cite>Isaiah 43:19 (NKJV)</cite></blockquote>
+<p>Isaiah 43:19 does not ask us to pretend pain is good or ignore what is broken. It invites us to look again, ask for discernment and stay open to the work God may be beginning beneath the surface.</p>
+<div class="card" style="margin:28px 0"><h2>Download the December 1 prayer call handout</h2><p>Keep the key teachings, reflection questions, Scriptures, prayer focus and December challenge from this message.</p><div class="btns"><a class="btn gold" href="/assets/notes/fight-to-win-marriages-2026-12-01-god-is-doing-a-new-thing.pdf" download>Download the 2-Page Handout</a><a class="btn ghost" href="/prayer-call-notes/2026-12-01-god-is-doing-a-new-thing/">Read the Full Call Recap</a></div></div>
+<h2>A new thing may begin before you can see the result</h2>
+<p>We often recognize change only after the outcome becomes visible: communication improves, trust returns or a spouse takes a hopeful step. But new growth begins before it becomes obvious. A seed pushes roots into the soil long before anyone sees a shoot.</p>
+<p>That is why Terrie encouraged listeners to ask, &ldquo;Lord, give me eyes to see what You are doing.&rdquo; Your circumstances deserve honest attention, but they do not always tell the whole story. God may be forming character, exposing a wound that needs care, redirecting an unhealthy pattern or preparing you for a wiser response.</p>
+<h2>Sometimes an answered prayer looks like an opportunity to practice</h2>
+<p>If you pray for patience, you may be given a situation that requires patience. If you ask God to help you forgive, you may face a moment when forgiveness becomes a real decision rather than an idea. Growth is not proven by what we say we value; it becomes visible in how we respond when that value is tested.</p>
+<p>This does not excuse repeated harm or remove accountability. Forgiveness is not permission for someone to continue hurting you, and patience is not silence in the face of danger. It means allowing God to shape your response while you also use truth, boundaries and wise support.</p>
+<h2>Let God work on both spouses</h2>
+<p>It is natural to bring your spouse's behavior to God and ask Him to change it. The harder prayer is, &ldquo;Lord, while You work on my spouse, show me what You want to form in me.&rdquo;</p>
+<ul class="checks">
+<li><strong>Patience</strong> that slows down a reactive answer.</li>
+<li><strong>Forgiveness</strong> that releases bitterness without removing accountability.</li>
+<li><strong>Humility</strong> that can admit where you were wrong.</li>
+<li><strong>Kindness</strong> that does not depend on winning an argument.</li>
+<li><strong>Discernment</strong> that recognizes when to speak, wait, set a boundary or seek help.</li>
+</ul>
+<p>You cannot control your spouse's heart, timeline or choices. You can surrender them to God and stay responsible for the work He is asking you to do.</p>
+<h2>What to do when the situation looks worse</h2>
+<ol>
+<li><strong>Pause.</strong> Do not turn one painful moment into a final verdict about your marriage.</li>
+<li><strong>Pray.</strong> Ask for discernment, peace, wisdom and a clear view of what is really happening.</li>
+<li><strong>Practice.</strong> Exercise forgiveness, patience, healthy communication and self-control.</li>
+<li><strong>Surrender.</strong> Release your attempt to control your spouse, the timeline or the exact form of the answer.</li>
+<li><strong>Keep seeking.</strong> Stay close to God through Scripture, prayer, worship, wise counsel and consistent action.</li>
+</ol>
+<h2>Trusting God is not the same as ignoring reality</h2>
+<p>Faith and wisdom belong together. You can believe God is able to restore a marriage while also naming problems honestly, setting boundaries, requesting accountability and getting qualified help. Prayer can work alongside pastoral care, licensed counseling, legal guidance and emergency intervention.</p>
+<p>If you or your children are in immediate danger, call 911 and move to safety. Faith never requires tolerating abuse or remaining in a dangerous situation.</p>
+<h2>A prayer for eyes to see</h2>
+<blockquote class="verse">Lord, thank You for hearing every prayer and seeing every tear. Give us eyes to recognize the new work You are beginning in us, our spouses and our marriages. Help us practice forgiveness and patience, surrender what we cannot control and take the next wise step. Restore what is wounded and let our marriages reflect Your love. In Jesus' name, amen.</blockquote>
+<h2>Finish the year by fighting for another marriage</h2>
+<p>The December challenge is to choose one marriage and stand in the gap with faithful, discreet prayer throughout the month. Pray for each spouse, their relationship with God, their covenant, home, family and future. Protect their dignity, avoid gossip and trust God with your own concerns while you care for someone else.</p>
+<h2>Keep standing with us</h2>
+<ul>
+<li><a href="/assets/notes/fight-to-win-marriages-2026-12-01-god-is-doing-a-new-thing.pdf" download>Download the December 1 &ldquo;God Is Doing a New Thing&rdquo; handout</a>.</li>
+<li><a href="/prayer-call-notes/2026-12-01-god-is-doing-a-new-thing/">Read the complete December 1 call recap</a>.</li>
+<li><a href="/prayer-call-notes/">Browse all Tuesday prayer call notes and downloads</a>.</li>
+<li><a href="/tuesday-prayer-call/">Join the free Tuesday marriage prayer and fasting call</a> at 6:00 PM CT.</li>
+</ul>
+""",
+        "faqs": [
+            ("How can I tell if God is doing a new thing in my marriage?", "Look for changes in perspective, character, communication, boundaries and willingness to seek help - not only a completed outcome. Ask God for discernment and compare each step with Scripture and wise counsel."),
+            ("Does trusting God mean ignoring marriage problems?", "No. Trusting God can include honest conversations, accountability, healthy boundaries, pastoral care, licensed counseling, legal guidance and emergency help when safety is at risk."),
+            ("Where can I download the December 1 prayer call notes?", "The two-page God Is Doing a New Thing handout is available from this article and the Tuesday prayer call notes archive."),
+        ],
+    },
+    {
         "slug": "just-thank-him-while-waiting-marriage-restoration",
         "title": "Just Thank Him: How to Praise God While You Wait for Marriage Restoration",
         "seo_title": "Praise God While Waiting for Marriage Restoration | Fight to Win Marriages",
