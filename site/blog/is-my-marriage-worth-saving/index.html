@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/styles.css?v=20261115-quickwins">
+<link rel="stylesheet" href="/assets/styles.css?v=20261208-redesign">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -308,7 +308,11 @@ document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return
 <nav class="mobile-cta" aria-label="Quick actions"><a class="btn gold" href="https://calendly.com/fighttowinmarriages/30min" target="_blank" rel="noopener">Talk with Terrie</a><a class="btn" href="/tuesday-prayer-call/">Join Tuesday Call</a></nav>
 <script>
 const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
-b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+const setMenu=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+b.addEventListener('click',()=>setMenu(!n.classList.contains('open')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&n.classList.contains('open')){setMenu(false);b.focus()}});
+const m=document.querySelector('.mobile-cta');
+if(m){m.classList.add('armed');const t=()=>m.classList.toggle('show',scrollY>innerHeight*.6);addEventListener('scroll',t,{passive:true});t()}
 </script>
 </body>
 </html>
