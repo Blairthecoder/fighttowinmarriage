@@ -604,4 +604,84 @@ POSTS = [
             ("Can I pray for another couple if my own marriage is struggling?", "Yes. You do not need a perfect marriage to intercede for others. Surrender your own concerns to God while you pray, trusting Him to work in both marriages at once."),
         ],
     },
+    {
+        "slug": "year-end-marriage-evaluation",
+        "title": "How to Do a Year-End Marriage Evaluation Without Starting a Fight",
+        "seo_title": "Year-End Marriage Evaluation for Christian Couples | Fight to Win Marriages",
+        "desc": "Use this prayerful year-end marriage evaluation to celebrate growth, discuss what needs to change, and prepare your marriage for a stronger new year.",
+        "date": "2026-12-09",
+        "hub": "restoration",
+        "intent": "how-to",
+        "excerpt": "Three honest questions can help you close the year with clarity instead of criticism. Here is how to reflect, listen, and prepare your marriage for a stronger new year.",
+        "body": """
+<p>The end of a year is a natural time to review finances, goals, habits, and work. Your marriage deserves that same intentional attention. A year-end marriage evaluation is not a performance review, a list of complaints, or an opportunity to prove who caused more problems. Done prayerfully, it is a way to thank God for growth, identify what needs care, and enter the new year with greater understanding.</p>
+
+<p>During the December 8 Fight to Win Marriages prayer call, Terrie Beeman introduced a two-part exercise. The first part happens privately with God. The second happens after a couple prays together and agrees to listen honestly.</p>
+
+<blockquote class="verse">"Search me, O God, and know my heart: try me, and know my thoughts."<cite>Psalm 139:23 (KJV)</cite></blockquote>
+
+<h2>Why begin with your own heart?</h2>
+<p>Most difficult marriage conversations begin with a list of what the other person needs to change. Psalm 139 turns the light inward first. Before asking your spouse to explain what went wrong, ask God to show you where you loved well, where you withdrew, where you became defensive, and where you need help growing.</p>
+
+<p>This is not about accepting responsibility for another person's choices. It is about taking responsibility for the part you can actually change. A sincere heart check creates humility, and humility makes honest communication safer.</p>
+
+<h2>Part one: Reflect with God</h2>
+<p>Set aside uninterrupted time. Pray, write, and resist the temptation to make your answers about your spouse. Ask:</p>
+<ol class="checks">
+<li><strong>What did I do well as a spouse this year?</strong> Name the ways you showed patience, faithfulness, affection, service, presence, prayer, or support.</li>
+<li><strong>What did I not do well?</strong> Be specific about patterns such as harsh words, emotional distance, screen time, avoidance, impatience, or failing to follow through.</li>
+<li><strong>Where do I need God's help to improve?</strong> Choose one or two areas where prayer, accountability, counseling, or a new habit could produce meaningful change.</li>
+</ol>
+
+<p>Remember that being a good spouse in general is not the same as becoming the right spouse for your particular partner. Something that felt normal in the home where you grew up may not make your husband or wife feel heard, valued, or loved.</p>
+
+<h2>Part two: Pray, ask, and listen</h2>
+<p>Choose a calm time when neither of you is rushing, exhausted, or already upset. Pray together before the conversation. Then ask your spouse the same three questions:</p>
+<ul class="checks">
+<li>What did I do well this year as your spouse?</li>
+<li>What did I not do well?</li>
+<li>How can I improve and love you more intentionally?</li>
+</ul>
+
+<p>Your job is to listen, not to grade the answer. James 1:19 tells believers to be quick to hear, slow to speak, and slow to anger. If you interrupt every concern with an explanation, your spouse may stop being honest. You can ask a clarifying question, take notes, and thank them for telling you the truth without agreeing with every detail in the moment.</p>
+
+<h2>Five commitments that keep the conversation constructive</h2>
+<ol>
+<li><strong>Pray before speaking.</strong> Invite God into the tone, timing, and purpose of the conversation.</li>
+<li><strong>Tell the truth with love.</strong> Avoid sarcasm, insults, threats, and exaggerated words such as "always" and "never."</li>
+<li><strong>Listen without preparing a rebuttal.</strong> Try to understand the experience behind your spouse's words.</li>
+<li><strong>Stay focused on growth.</strong> Do not turn the exercise into a replay of every disagreement from the year.</li>
+<li><strong>End with one practical commitment each.</strong> A small, clear change is more useful than a vague promise to "do better."</li>
+</ol>
+
+<h2>If your spouse will not participate</h2>
+<p>You can still complete the personal reflection. Ask God to change what needs to change in you and to prepare your spouse's heart in His timing. Do not use the exercise as another reason to pressure, lecture, or chase. If you are currently standing for your marriage alone, read our guide to [[/save-my-marriage-alone/|saving your marriage when you are the only one fighting]].</p>
+
+<h2>Do not let the wrong voices lead your marriage</h2>
+<p>Close friends and relatives may love you while still giving advice that weakens your covenant. Look for people who support truth, wise boundaries, safety, accountability, and reconciliation where possible. Terrie's reminder from the call was to take concerns to God before taking them to everyone else: run to the throne, not to the phone.</p>
+
+<h2>Pray for another marriage too</h2>
+<p>December's Fight to Win challenge asks participants to pray daily for another couple with the same commitment they would want someone to give their own marriage. Interceding for someone else can interrupt the cycle of constant worry about your own situation and create a healthier circle of prayer and accountability.</p>
+
+<p>Read the complete [[/prayer-call-notes/2026-12-08-year-end-marriage-evaluation/|December 8 prayer call recap]] and download the printable two-page evaluation and prayer guide.</p>
+
+<h2>A prayer for your year-end conversation</h2>
+<blockquote class="verse">"Lord, search my heart and show me where I have loved well and where I need to grow. Give me humility to receive my spouse's feedback without offense. Help us keep what is healthy, leave harmful patterns behind, and enter the new year stronger, wiser, and more united. In Jesus' name, amen."</blockquote>
+
+<h2>Keep growing with support</h2>
+<ul>
+<li>[[/tuesday-prayer-call/|Join the free Tuesday marriage prayer and fasting call]] at 6:00 PM Central.</li>
+<li>Use the [[/prayer-call-notes/|Tuesday call notes archive]] for printable recaps, Scriptures, and reflection questions.</li>
+<li>Explore [[/marriage-coaching/|Christian marriage coaching with Terrie Beeman]] if you need help having hard conversations or turning insight into change.</li>
+<li>Read the earlier [[/prayer-call-notes/2026-10-20-spiritual-heart-check/|Spiritual Heart Check]] for more guided reflection.</li>
+</ul>
+
+<p class="micro"><strong>A note on safety:</strong> Reflection and communication exercises are not appropriate substitutes for safety planning. If a conversation could lead to violence, threats, intimidation, or retaliation, seek appropriate professional help and prioritize safety. Call 911 in an emergency or the National Domestic Violence Hotline at <a href="tel:18007997233">1-800-799-7233</a>.</p>
+""",
+        "faqs": [
+            ("What questions should couples ask during a year-end marriage evaluation?", "Ask what each spouse did well, what each did not do well, and how each person can improve. Begin with personal prayer and reflection before discussing the questions together."),
+            ("How do we keep a marriage evaluation from becoming an argument?", "Choose a calm time, pray first, listen without interrupting, avoid sarcasm and blame, and focus on one or two practical changes instead of replaying every disagreement."),
+            ("Can I do the marriage evaluation if my spouse will not participate?", "Yes. Complete the personal reflection with God, work on the part you can change, and pray for your spouse's heart without pressuring them to participate."),
+        ],
+    },
 ]
