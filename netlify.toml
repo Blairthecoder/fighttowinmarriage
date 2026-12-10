@@ -34,3 +34,9 @@
   from = "/free-guide"
   to = "/get-help/"
   status = 301
+
+# Internal Rank Forge reports: keep out of search indexes.
+[[headers]]
+  for = "/internal/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
