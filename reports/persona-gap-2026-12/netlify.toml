@@ -1,0 +1,3 @@
+# Internal Rank Forge report. Deployed as its own Netlify site, never as part of the client site.
+[build]
+  publish = "."
