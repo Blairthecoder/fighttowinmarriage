@@ -605,6 +605,101 @@ POSTS = [
         ],
     },
     {
+        "slug": "how-childhood-wounds-affect-marriage",
+        "title": "How Childhood Wounds Affect Marriage and How Christian Couples Can Heal",
+        "seo_title": "How Childhood Wounds Affect Marriage | Christian Healing Guide",
+        "desc": "Learn how unresolved childhood wounds can shape conflict, trust, boundaries, and connection in marriage, plus practical steps Christian couples can take to heal.",
+        "date": "2026-12-16",
+        "hub": "restoration",
+        "intent": "how-to",
+        "excerpt": "Old family patterns can follow us into marriage without our permission. They do not have to control the future. Learn how to recognize the roots, respond with grace and truth, and build a healthier legacy together.",
+        "body": """
+<p>You can deeply love your spouse and still react from pain that began long before the two of you met. A raised voice may feel like danger. A request for space may feel like abandonment. A simple disagreement may awaken fear, shame, defensiveness, or the need to keep everyone happy.</p>
+
+<p>These responses do not mean your marriage is doomed. They may mean that an old wound or learned family pattern needs attention. During the [[/prayer-call-notes/2026-12-15-heal-the-roots-build-a-new-legacy/|December 15 Fight to Win Marriages prayer call]], Terrie Beeman encouraged couples to honor marriage as a covenant while allowing God to reveal and heal the roots that keep producing unhealthy fruit.</p>
+
+<blockquote class="verse">"Search me, O God, and know my heart: try me, and know my thoughts: And see if there be any wicked way in me, and lead me in the way everlasting."<cite>Psalm 139:23-24 (KJV)</cite></blockquote>
+
+<h2>How childhood experiences can show up in marriage</h2>
+<p>Children learn what relationships feel like before they have words for what they are learning. The home where you grew up may have taught you to speak openly, repair conflict, and trust love. It may also have taught you to avoid hard conversations, expect rejection, take responsibility for everyone else's emotions, or protect yourself by shutting down.</p>
+
+<p>In adult marriage, those lessons can appear as:</p>
+<ul class="checks">
+<li><strong>People-pleasing:</strong> saying yes to avoid conflict, then carrying quiet resentment.</li>
+<li><strong>Conflict avoidance:</strong> burying concerns until distance or anger grows.</li>
+<li><strong>Defensiveness:</strong> hearing feedback as an attack instead of information.</li>
+<li><strong>Fear of abandonment:</strong> chasing, controlling, or panicking when a spouse needs space.</li>
+<li><strong>Emotional withdrawal:</strong> becoming silent or unavailable when a conversation feels unsafe.</li>
+<li><strong>Unequal responsibility:</strong> repeating what you saw at home instead of discussing household and parenting needs as partners.</li>
+</ul>
+
+<p>A pattern explains a reaction, but it does not excuse cruelty, manipulation, betrayal, or abuse. Each spouse remains responsible for present choices and for seeking the help needed to change harmful behavior.</p>
+
+<h2>Notice the pattern before blaming the person</h2>
+<p>Ephesians 6:12 reminds believers that the deepest battle is not against flesh and blood. Your spouse is not your enemy. That truth does not erase accountability. It changes the goal of the conversation from defeating each other to identifying the cycle that is defeating connection.</p>
+
+<p>Instead of saying, "You never care about me," try naming what happens:</p>
+<ol>
+<li>What happened just before the reaction?</li>
+<li>What did I feel in my body and emotions?</li>
+<li>What story did I immediately tell myself?</li>
+<li>What did I do next?</li>
+<li>What response would have been healthier, clearer, and more loving?</li>
+</ol>
+
+<p>This kind of reflection is not about diagnosing your spouse. It is an invitation to take responsibility for your own responses and to become curious about what each person needs.</p>
+
+<h2>Five steps toward healing old wounds together</h2>
+<ol class="checks">
+<li><strong>Pray for honest self-awareness.</strong> Ask God to show you what you learned about conflict, love, responsibility, trust, and safety in childhood.</li>
+<li><strong>Tell the truth without weaponizing the past.</strong> Share your experience in plain language. Do not use your spouse's story to shame them or win an argument.</li>
+<li><strong>Listen to understand.</strong> When feedback is difficult, slow down. Ask a clarifying question before defending yourself.</li>
+<li><strong>Choose one new response.</strong> Replace a broad promise to change with a specific practice, such as taking a 20-minute pause and returning to the conversation at an agreed time.</li>
+<li><strong>Invite wise support.</strong> Pastoral care, [[/marriage-coaching/|Christian marriage coaching]], and licensed counseling can help couples uncover patterns and practice healthier ways of relating.</li>
+</ol>
+
+<h2>Healthy boundaries are part of healing</h2>
+<p>A boundary is not a punishment or a threat. It clearly states what you will do to protect safety, dignity, health, and honest communication. A healthy boundary might sound like, "I want to finish this conversation, and I will return when we can speak without insults." The boundary describes your response. It does not attempt to control another adult.</p>
+
+<p>Boundaries also make shared responsibility clearer. Couples can discuss who handles specific household, parenting, financial, and emotional tasks instead of relying on assumptions inherited from their families.</p>
+
+<h2>Build the legacy you want to pass forward</h2>
+<p>Generational healing is not pretending the past never happened. It is recognizing what should not continue and practicing a healthier way. Your children and future generations can learn that conflict can be repaired, truth can be spoken with love, responsibilities can be shared, and asking for help is a sign of wisdom.</p>
+
+<p>Romans 12:2 connects transformation with a renewed mind. Prayer matters, and so does practice. Choose one family pattern you do not want to pass forward. Then choose one repeatable response that reflects the legacy you want to build.</p>
+
+<h2>Three questions for a healing conversation</h2>
+<ul class="checks">
+<li>What did I learn about love and conflict in the home where I grew up?</li>
+<li>How might that lesson be helping or hurting our marriage today?</li>
+<li>What one healthier response can we practice together this week?</li>
+</ul>
+
+<p>If you want a broader review before the new year, use this [[/blog/year-end-marriage-evaluation/|prayerful year-end marriage evaluation]]. For help beginning a sensitive conversation, read [[/blog/how-to-talk-to-your-husband-about-marriage-problems/|how to talk about marriage problems without making things worse]].</p>
+
+<h2>Download the December 15 prayer call notes</h2>
+<p>The printable handout includes five key teachings, a year-end evaluation, conversation commitments, prayer points, Scriptures, and practical next steps. [[/prayer-call-notes/2026-12-15-heal-the-roots-build-a-new-legacy/|Read the complete December 15 recap]] or <a href="/assets/notes/fight-to-win-marriages-2026-12-15-heal-the-roots-build-a-new-legacy.pdf" download>download the two-page notes PDF</a>.</p>
+
+<h2>A prayer for healing the roots</h2>
+<blockquote class="verse">Lord, search my heart and show me the wounds, beliefs, words, and habits that need Your healing. Help me receive truth with humility, speak with love, and treat my spouse as my partner instead of my enemy. Renew our minds, teach us healthier responses, and help us build a legacy of faith, safety, honesty, and love. In Jesus' name, amen.</blockquote>
+
+<h2>Keep growing with support</h2>
+<ul>
+<li>[[/tuesday-prayer-call/|Join the free Tuesday marriage prayer and fasting call]] at 6:00 PM Central.</li>
+<li>Browse the [[/prayer-call-notes/|prayer call notes archive]] for more printable recaps and exercises.</li>
+<li>Explore [[/marriage-coaching/|marriage coaching with Terrie Beeman]] for help turning insight into action.</li>
+<li>Use these [[/blog/spiritual-warfare-prayer-for-marriage/|spiritual warfare prayers for marriage]] while remembering that prayer and practical care work together.</li>
+</ul>
+
+<p class="micro"><strong>A note on safety:</strong> Covenant commitment never requires accepting abuse or remaining in danger. If honest conversation could lead to violence, threats, intimidation, or retaliation, prioritize safety and seek qualified help. Read [[/blog/when-standing-isnt-safe/|When Standing for Your Marriage Is Not Safe]]. Call 911 in an emergency or the National Domestic Violence Hotline at <a href="tel:18007997233">1-800-799-7233</a>.</p>
+""",
+        "faqs": [
+            ("Can childhood wounds ruin a marriage?", "Childhood wounds can influence communication, trust, boundaries, and conflict, but they do not have to determine the future. Honest self-awareness, responsibility, prayer, new relational skills, and qualified support can help couples change harmful patterns."),
+            ("How do I talk about childhood trauma with my spouse?", "Choose a calm time, speak from your own experience, avoid diagnosing or blaming, and explain what support would help. Share only what feels safe, and consider a licensed counselor if the conversation is overwhelming or repeatedly becomes harmful."),
+            ("When should Christian couples seek counseling?", "Seek qualified counseling when the same cycle keeps repeating, trauma reactions interfere with daily life, trust or communication continues to deteriorate, or either spouse feels unsafe. Prayer, pastoral care, and professional treatment can complement one another."),
+        ],
+    },
+    {
         "slug": "year-end-marriage-evaluation",
         "title": "How to Do a Year-End Marriage Evaluation Without Starting a Fight",
         "seo_title": "Year-End Marriage Evaluation for Christian Couples | Fight to Win Marriages",
